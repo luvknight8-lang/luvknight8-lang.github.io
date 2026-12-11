@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mandala of the Month | Free Mandala Coloring Pages, New Every Month | PaperPetalStudio</title>
+<meta name="description" content="Seven new mandala coloring pages every month, themed to the month's festivals and season. Color them online or download a free A4 PDF to print. Vote for your favourites to shape next month's set.">
+<link rel="canonical" href="https://luvknight8-lang.github.io/paperpetal/mandala-of-the-month/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mandala of the Month | Free coloring pages, new every month">
+<meta property="og:description" content="Seven new mandalas every month. Color online or print the free PDF.">
+<meta property="og:image" content="https://luvknight8-lang.github.io/paperpetal/thumbs/free-mandala-01.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;600;700&display=swap">
+<style>
+/* VOICE: warm, playful, calm craft; a festival in each month
+   IDEA: a coloring book page that turns itself every month
+   PICTURE: the big mandala itself, ready to color
+   COLOUR and TYPE: month palette leads, deep band of the accent; Baloo 2 + Nunito
+   LAYOUT: band title, mandala left with tools, seven thumbs and print/digital cards right */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141218);--ink:light-dark(#1d1b26,#efedf5);--soft:light-dark(#f4f2f7,#211e29);--line:light-dark(#e3e0ea,#34303f);--acc:#1c7ed6;--deep:color-mix(in srgb,var(--acc) 52%,#08060c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+.top{background:var(--deep);color:#fff;padding-bottom:clamp(20px,3vw,36px)}
+.brand{font:700 17px/1 "Baloo 2",sans-serif;opacity:.85;margin-bottom:14px}
+.top h1{font-size:clamp(32px,5vw,50px)}
+.top p{margin:10px 0 0;max-width:62ch;opacity:.9}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:rgba(255,255,255,.16);border-radius:99px;padding:4px 12px;font-size:14px;font-weight:600}
+.work{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.paper{background:#fff;border-radius:18px;box-shadow:0 1px 0 var(--line),0 10px 30px rgba(20,10,40,.12);padding:clamp(8px,2vw,20px)}
+#big{display:block;width:100%;height:auto;aspect-ratio:1;touch-action:manipulation;cursor:crosshair}
+.cap{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:14px 2px 10px;flex-wrap:wrap}
+.cap h2{font-size:24px}.cap span{color:color-mix(in srgb,var(--ink) 65%,transparent);font-size:14px}
+.pal{display:flex;flex-wrap:wrap;gap:8px}
+.sw{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);cursor:pointer;padding:0}
+.sw[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:2px}
+.sw.pick{position:relative;overflow:hidden;background:conic-gradient(red,orange,yellow,lime,cyan,blue,magenta,red)}
+.sw.pick input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+button.b{font:700 16px Nunito,sans-serif;min-height:44px;padding:0 18px;border-radius:12px;border:2px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer}
+button.b.main{background:var(--acc);border-color:var(--acc);color:#fff}
+button.b:focus-visible,.sw:focus-visible,.th:focus-visible,#note:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.side h2{font-size:26px;margin-bottom:12px}
+.thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.th{background:#fff;border:2px solid var(--line);border-radius:14px;padding:6px;cursor:pointer;display:grid;gap:2px;justify-items:center;color:#1d1b26;font:600 13px Nunito,sans-serif}
+.th svg{width:100%;height:auto;aspect-ratio:1}
+.th[aria-current=true]{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.card{background:var(--soft);border-radius:16px;padding:16px}
+.card h3{font-size:21px;margin-bottom:4px}.card p{margin:0 0 12px;font-size:15px}
+.msg{min-height:1.5em;font-size:14px;margin-top:8px}
+.strip{background:var(--soft)}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+.strip h2{font-size:24px}.strip p{margin:4px 0 0}
+.book .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;border:2px dashed var(--acc);border-radius:20px;padding:clamp(18px,3vw,32px)}
+.book h2{font-size:clamp(24px,3vw,32px)}.book p{margin:6px 0 0}
+.fb{margin-top:22px;background:var(--soft);border-radius:16px;padding:16px}
+.fb h3{font-size:21px}.row.tight{margin-top:10px}
+button.vote[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.lab{display:block;margin-top:14px;font-weight:700;font-size:15px}
+#note{flex:1 1 220px;font:16px Nunito,sans-serif;min-height:44px;padding:0 12px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.hint{margin:10px 0 0;font-size:14px;color:color-mix(in srgb,var(--ink) 65%,transparent)}
+footer{padding:20px max(5vw,16px) 36px;font-size:13px;color:color-mix(in srgb,var(--ink) 60%,transparent)}
+@media(max-width:860px){.work{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.thumbs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.th{flex:0 0 88px;scroll-snap-align:start}.two{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){#big .r{transition:fill .18s}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+  <div class="brand"><a href="../" style="color:inherit;text-decoration:none">PaperPetalStudio</a> · Mandala of the Month</div>
+  <h1 id="ttl">This month's mandalas</h1>
+  <p id="sub">Seven new mandalas every month, drawn for the month's festivals and season. Color them here, or print them and color by hand.</p>
+  <div class="chips" id="chips"></div>
+</div></header>
+
+<main class="band"><div class="wrap work">
+  <section>
+    <div class="paper"><svg id="big" viewBox="-206 -206 412 412" role="img" aria-label="Mandala to color"></svg></div>
+    <div class="cap"><h2 id="cap">No. 1</h2><span>Tap any shape to fill it</span></div>
+    <div class="pal" id="pal"></div>
+    <div class="row">
+      <button class="b" id="undo">Undo</button>
+      <button class="b" id="reset">Start over</button>
+      <button class="b" id="png">Save my coloring (PNG)</button>
+    </div>
+    <div class="fb">
+      <h3>Did you like this one?</h3>
+      <div class="row tight">
+        <button class="b vote" id="up" aria-pressed="false">Love it</button>
+        <button class="b vote" id="down" aria-pressed="false">Not for me</button>
+      </div>
+      <label for="note" class="lab">Any idea for next month? (optional)</label>
+      <div class="row tight"><input id="note" maxlength="200" placeholder="e.g. more flowers, fewer tiny shapes"><button class="b" id="send">Send</button></div>
+      <p class="hint">At the end of the month we read every vote and idea. The new set on the 1st is made from them.</p>
+    </div>
+  </section>
+  <aside class="side">
+    <h2 id="sideh">This month's 7</h2>
+    <div class="thumbs" id="thumbs"></div>
+    <div class="two">
+      <div class="card"><h3>Physical</h3><p>Download an A4 PDF, print it and color it with your own pencils.</p><button class="b main" id="pdf">Download PDF</button></div>
+      <div class="card"><h3>Digital</h3><p>Pick a color, tap a shape. Your coloring stays saved on this device.</p><button class="b" id="pdfall">All 7 in one PDF</button></div>
+    </div>
+    <div class="msg" id="msg" role="status"></div>
+  </aside>
+</div></main>
+
+<section class="band strip"><div class="wrap">
+  <div><h2>A new set arrives on the 1st</h2><p id="next">Next set soon.</p></div>
+</div></section>
+
+<section class="band book"><div class="wrap">
+  <div><h2>Want 30 more mandalas?</h2><p>Full PaperPetalStudio coloring books are on Gumroad.</p></div>
+  <a class="b main" id="bookbtn" href="https://paperpetalstudioin.gumroad.com" rel="noopener" style="display:inline-flex;align-items:center;text-decoration:none">See the coloring books</a>
+</div></section>
+
+<footer>Every mandala is drawn by code from the month and its number, so everyone sees the same 7 all month. Votes are counted at the end of each month and shape the next set. Free for personal use. <a href="../">More free pages</a> · <a href="/privacy/">Privacy</a></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const TH=[
+ ['January','Kites and sunshine','Makar Sankranti · Lohri · New Year',['kite','sun'],['#e8590c','#fab005','#e03131','#1c7ed6','#74c0fc','#2f9e44','#f783ac','#845ef7']],
+ ['February','Spring blossoms','Basant Panchami · Valentine\'s Day',['heart','flower'],['#d6336c','#ffe066','#fcc419','#f06595','#ff8787','#94d82d','#ae3ec9','#ffa94d']],
+ ['March','Festival of colours','Holi',['drop','flower'],['#7048e8','#e64980','#15aabf','#40c057','#fab005','#fd7e14','#f03e3e','#4263eb']],
+ ['April','Harvest gold','Baisakhi · Ram Navami · Easter',['leaf','sun'],['#e67700','#fcc419','#a9e34b','#2b8a3e','#c92a2a','#ffd8a8','#91a7ff','#f59f00']],
+ ['May','Summer mango','Mother\'s Day · summer',['mango','heart'],['#e8590c','#ffd43b','#82c91e','#2f9e44','#ff922b','#f59f00','#f783ac','#4dabf7']],
+ ['June','Lotus and rain','Yoga Day · monsoon',['lotus','drop'],['#0ca678','#f06595','#faa2c1','#20c997','#339af0','#1864ab','#ffd43b','#9775fa']],
+ ['July','Peacock monsoon','Monsoon · Guru Purnima',['feather','drop'],['#1971c2','#0c8599','#2b8a3e','#5f3dc4','#fab005','#66d9e8','#82c91e','#364fc7']],
+ ['August','Rakhi and flute','Raksha Bandhan · Independence Day · Janmashtami',['feather','flower'],['#e8590c','#ff9933','#138808','#1c3faa','#e03131','#fcc419','#ae3ec9','#4dabf7']],
+ ['September','Ganesh and pookalam','Ganesh Chaturthi · Onam',['flower','drop'],['#f76707','#fab005','#e03131','#c2255c','#2f9e44','#ffd43b','#e8590c','#ae3ec9']],
+ ['October','Garba nights','Navratri · Dussehra · Halloween',['diamond','star'],['#c2255c','#e03131','#fab005','#7048e8','#1098ad','#f76707','#37b24d','#e64980']],
+ ['November','Diwali diyas','Diwali · Guru Nanak Jayanti',['diya','star'],['#e67700','#ff6b00','#e03131','#ffd43b','#9c36b5','#c2255c','#0b7285','#a61e4d']],
+ ['December','Snowflakes and stars','Christmas · New Year',['snow','star'],['#1c7ed6','#74c0fc','#c92a2a','#2b8a3e','#fcc419','#5c7cfa','#a5d8ff','#e8590c']]
+];
+const LV=['Easy','Easy','Medium','Medium','Medium','Detailed','Detailed'];
+const BASE=['#ffffff','#1d1b26','#868e96','#8d5524','#ffc9a8'];
+const f=n=>+n.toFixed(2);
+function hash(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
+function rng(seed){let a=hash(seed);return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const star=(n,s,k)=>{const p=[];for(let i=0;i<n*2;i++){const r=i%2?s*k:s,a=Math.PI*i/n-Math.PI/2;p.push(f(r*Math.cos(a))+' '+f(r*Math.sin(a)))}return'M'+p.join('L')+'Z'};
+const petal=(a,h)=>`M0 ${f(h/2)}C${f(a)} ${f(h/6)} ${f(a)} ${f(-h/6)} 0 ${f(-h/2)}C${f(-a)} ${f(-h/6)} ${f(-a)} ${f(h/6)} 0 ${f(h/2)}Z`;
+const drop=s=>`M0 ${f(-s)}C${f(.75*s)} ${f(-.15*s)} ${f(.7*s)} ${f(s)} 0 ${f(s)}C${f(-.7*s)} ${f(s)} ${f(-.75*s)} ${f(-.15*s)} 0 ${f(-s)}Z`;
+const P=(d,tr)=>({d,tr}),C=(x,y,r)=>({c:[x,y,r]});
+const MOT={
+ kite:s=>[P(`M0 ${f(-s)}L${f(.65*s)} ${f(-.1*s)}L0 ${f(s)}L${f(-.65*s)} ${f(-.1*s)}Z`),P(`M0 ${f(-.45*s)}L${f(.3*s)} ${f(-.05*s)}L0 ${f(.45*s)}L${f(-.3*s)} ${f(-.05*s)}Z`)],
+ sun:s=>[P(star(10,s,.62)),C(0,0,.42*s)],
+ heart:s=>[P(`M0 ${f(.8*s)}C${f(-1.2*s)} ${f(-.1*s)} ${f(-.5*s)} ${f(-1.1*s)} 0 ${f(-.35*s)}C${f(.5*s)} ${f(-1.1*s)} ${f(1.2*s)} ${f(-.1*s)} 0 ${f(.8*s)}Z`)],
+ drop:s=>[P(drop(s)),C(0,f(.35*s),f(.3*s))],
+ leaf:s=>[P(petal(.55*s,2*s)),P(petal(.22*s,1.2*s))],
+ flower:s=>[...[0,1,2,3,4,5].map(i=>C(f(.55*s*Math.sin(i*Math.PI/3)),f(-.55*s*Math.cos(i*Math.PI/3)),f(.36*s))),C(0,0,.32*s)],
+ mango:s=>[P(drop(s),'rotate(25)'),P(drop(.45*s),'rotate(25)')],
+ lotus:s=>[P(petal(.4*s,1.6*s),`rotate(-38 0 ${f(.7*s)})`),P(petal(.4*s,1.6*s),`rotate(38 0 ${f(.7*s)})`),P(petal(.42*s,1.8*s))],
+ feather:s=>[{e:[0,0,f(.55*s),f(s)]},C(0,f(-.2*s),f(.34*s)),C(0,f(-.2*s),f(.15*s))],
+ diamond:s=>[P(`M0 ${f(-s)}L${f(.6*s)} 0L0 ${f(s)}L${f(-.6*s)} 0Z`),C(0,0,.22*s)],
+ star:s=>[P(star(5,s,.45)),C(0,0,.18*s)],
+ snow:s=>[P(star(6,s,.4)),C(0,0,.24*s)],
+ diya:s=>[P(`M${f(-s)} ${f(.1*s)}Q0 ${f(1.15*s)} ${f(s)} ${f(.1*s)}Z`),P(`M0 ${f(-s)}C${f(.38*s)} ${f(-.55*s)} ${f(.3*s)} ${f(-.02*s)} 0 ${f(-.02*s)}C${f(-.3*s)} ${f(-.02*s)} ${f(-.38*s)} ${f(-.55*s)} 0 ${f(-s)}Z`)]
+};
+const ann=(a,b)=>`M${f(b)} 0A${f(b)} ${f(b)} 0 1 0 ${f(-b)} 0A${f(b)} ${f(b)} 0 1 0 ${f(b)} 0ZM${f(a)} 0A${f(a)} ${f(a)} 0 1 1 ${f(-a)} 0A${f(a)} ${f(a)} 0 1 1 ${f(a)} 0Z`;
+const pt=(r,a)=>f(r*Math.cos(a))+' '+f(r*Math.sin(a));
+const sector=(a,b,t0,t1)=>`M${pt(a,t0)}L${pt(b,t0)}A${f(b)} ${f(b)} 0 0 1 ${pt(b,t1)}L${pt(a,t1)}A${f(a)} ${f(a)} 0 0 0 ${pt(a,t0)}Z`;
+
+function gen(seed,level,th,wt){
+  const r=rng(seed),pick=a=>a[Math.floor(r()*a.length)];
+  const wpick=(a,w)=>{if(!w||r()<.2)return pick(a);const tot=a.reduce((s,x)=>s+(w[x]??1),0);let x=r()*tot;for(const y of a){x-=w[y]??1;if(x<0)return y}return a[a.length-1]};
+  const R=200,F=wpick([8,10,12,16],wt&&wt.F),n=[4,4,5,5,6,6,7][level],used=[];
+  let r0=R*(.11+r()*.05);const out=[C(0,0,f(r0))];
+  out.push(...MOT[pick(th[3])](r0*.62));
+  const ws=Array.from({length:n},()=>.7+r()*.8),sum=ws.reduce((a,b)=>a+b),avail=R-r0;
+  const types=['petal','scallop','motif','sector','tri','arch'];let last='';
+  ws.forEach((w0,i)=>{
+    const r1=r0+avail*w0/sum,rm=(r0+r1)/2,h=r1-r0;
+    out.push({d:ann(r0,r1),ev:1});
+    let t;do t=i==n-1&&r()<.5?'petal':wpick(types,wt&&wt.T);while(t===last);last=t;used.push(t);
+    let k=F;while(2*Math.PI*rm/k>h*1.5&&k<F*4)k*=2;
+    const w=2*Math.PI*rm/k,mot=MOT[pick(th[3])],off=i%2?Math.PI/k:0;
+    for(let j=0;j<k;j++){
+      const t0=2*Math.PI*j/k+off-Math.PI/2;
+      if(t==='sector'){out.push({d:sector(r0,r1,t0,t0+2*Math.PI/k)});continue}
+      let it;
+      if(t==='petal'){const a=Math.min(w*.5,h*.55);it=[P(petal(a,h*.96)),P(petal(a*.45,h*.55))]}
+      else if(t==='scallop'){const c=Math.min(w*.46,h*.46);it=[C(0,0,f(c)),C(0,0,f(c*.48))]}
+      else if(t==='tri'){const b=w*r0/rm/2;it=[P(`M${f(-b)} ${f(h/2)}L0 ${f(-h/2)}L${f(b)} ${f(h/2)}Z`)]}
+      else if(t==='arch'){const a=Math.min(w*.45,h*.45);it=[P(`M${f(-a)} ${f(h/2)}L${f(-a)} ${f(-h/2+a)}A${f(a)} ${f(a)} 0 0 1 ${f(a)} ${f(-h/2+a)}L${f(a)} ${f(h/2)}Z`),C(0,f(-h/2+a),f(a*.45))]}
+      else it=mot(Math.min(w*.42,h*.42));
+      const rot=f((t0+Math.PI/2)*180/Math.PI);
+      it.forEach(x=>out.push({...x,tr:`rotate(${rot}) translate(0 ${f(-rm)})`+(x.tr?' '+x.tr:'')}));
+    }
+    r0=r1;
+  });
+  out.feat={T:used,F,L:LV[level]};
+  return out;
+}
+function svg(items,cols,sw,attrs=''){
+  const body=items.map((x,i)=>{
+    const a=` data-i="${i}" fill="${cols[i]||'#ffffff'}"${x.tr?` transform="${x.tr}"`:''}`;
+    if(x.c)return`<circle class="r"${a} cx="${x.c[0]}" cy="${x.c[1]}" r="${x.c[2]}"/>`;
+    if(x.e)return`<ellipse class="r"${a} cx="${x.e[0]}" cy="${x.e[1]}" rx="${x.e[2]}" ry="${x.e[3]}"/>`;
+    return`<path class="r"${a}${x.ev?' fill-rule="evenodd"':''} d="${x.d}"/>`;
+  }).join('');
+  return`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-206 -206 412 412"${attrs}><g stroke="#1d1b26" stroke-width="${sw}" stroke-linejoin="round">${body}</g></svg>`;
+}
+
+const now=new Date();
+let Y=now.getFullYear(),M=now.getMonth(),IDX=0,items=[],cols={},hist=[],cur=TH[M][4][0],dl=null;
+const key=()=>`mm-${Y}-${M+1}-${IDX}`;
+const load=()=>{try{return JSON.parse(localStorage.getItem(key())||'{}')}catch(e){return{}}};
+const save=()=>{try{localStorage.setItem(key(),JSON.stringify(cols))}catch(e){}};
+const seed=i=>`${Y}-${M+1}-${i}`;
+const NAME={petal:'petals',scallop:'round scallops',motif:'theme shapes',sector:'wedge rings',tri:'pointed spikes',arch:'arches'};
+const fbGet=()=>{try{return JSON.parse(localStorage.getItem('mm-feedback')||'{}')}catch(e){return{}}};
+const fbSet=o=>{try{localStorage.setItem('mm-feedback',JSON.stringify(o))}catch(e){}};
+const fkey=i=>`${Y}-${M+1}-${i}`;
+let WT=null;
+const API='https://mandala-feedback.luvknight8.workers.dev';
+const mnum=()=>Y*12+M;
+const VID=(()=>{try{let v=localStorage.getItem('mm-vid');if(!v){v=(crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+'-'+Math.random().toString(36).slice(2)).toLowerCase();localStorage.setItem('mm-vid',v)}return v}catch(e){return 'anon-'+Math.random().toString(36).slice(2,12)}})();
+const post=(path,body)=>fetch(API+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({m:mnum(),i:IDX,vid:VID,...body})}).then(r=>r.ok);
+async function weights(){
+  const k='mm-w-'+mnum();
+  try{const c=localStorage.getItem(k);if(c)return JSON.parse(c)}catch(e){}
+  try{
+    const ac=new AbortController(),t=setTimeout(()=>ac.abort(),3000);
+    const r=await fetch(`${API}/weights?m=${mnum()}`,{signal:ac.signal});clearTimeout(t);
+    if(!r.ok)return null;const j=await r.json();
+    if(j.final)try{localStorage.setItem(k,JSON.stringify(j.w))}catch(e){}
+    return j.w;
+  }catch(e){return null}
+}
+
+function head(){
+  const th=TH[M];
+  document.documentElement.style.setProperty('--acc',th[4][0]);
+  $('#ttl').textContent=`${th[0]} ${Y}: ${th[1]}`;
+  $('#chips').innerHTML=th[2].split(' · ').map(x=>`<span class="chip">${x}</span>`).join('');
+  $('#sideh').textContent=`${th[0]}'s 7 mandalas`;
+}
+function palette(){
+  const all=[...TH[M][4],...BASE];
+  if(!all.includes(cur))cur=all[0];
+  $('#pal').innerHTML=all.map(c=>`<button class="sw" style="background:${c}" data-c="${c}" aria-label="Color ${c}" aria-pressed="${c===cur}"></button>`).join('')+`<label class="sw pick" aria-label="Any color"><input type="color" id="any" value="#ff8800"></label>`;
+}
+function thumbs(){
+  $('#thumbs').innerHTML=Array.from({length:7},(_,i)=>{
+    let c={};try{c=JSON.parse(localStorage.getItem(`mm-${Y}-${M+1}-${i}`)||'{}')}catch(e){}
+    return`<button class="th" data-k="${i}" aria-current="${i===IDX}" aria-label="Mandala ${i+1}, ${LV[i]}">${svg(gen(seed(i),i,TH[M],WT),c,3.2)}<span>No. ${i+1} · ${LV[i]}</span></button>`;
+  }).join('');
+}
+function open(i){
+  IDX=i;items=gen(seed(i),i,TH[M],WT);cols=load();hist=[];
+  $('#big').outerHTML=svg(items,cols,1.3,' id="big" role="img" aria-label="Mandala to color"');
+  $('#cap').textContent=`No. ${i+1} · ${LV[i]}`;
+  document.querySelectorAll('.th').forEach(b=>b.setAttribute('aria-current',+b.dataset.k===i));
+  showVote();
+}
+function all(){head();palette();thumbs();open(Math.min(IDX,6));}
+
+document.addEventListener('click',e=>{
+  const r=e.target.closest('#big .r');
+  if(r){const i=r.dataset.i;hist.push([i,cols[i]]);cols[i]=cur;r.setAttribute('fill',cur);save();return}
+  const s=e.target.closest('.sw[data-c]');
+  if(s){cur=s.dataset.c;document.querySelectorAll('.sw').forEach(b=>b.setAttribute('aria-pressed',b===s));return}
+  const t=e.target.closest('.th');
+  if(t){open(+t.dataset.k);if(innerWidth<860)$('#big').scrollIntoView({behavior:'smooth',block:'center'})}
+});
+document.addEventListener('input',e=>{if(e.target.id==='any'){cur=e.target.value;document.querySelectorAll('.sw[data-c]').forEach(b=>b.setAttribute('aria-pressed',false))}});
+$('#undo').onclick=()=>{const h=hist.pop();if(!h)return;const[i,v]=h;if(v)cols[i]=v;else delete cols[i];document.querySelector(`#big .r[data-i="${i}"]`)?.setAttribute('fill',v||'#ffffff');save()};
+$('#reset').onclick=()=>{cols={};hist=[];save();thumbs();open(IDX)};
+
+const msg=t=>{$('#msg').textContent=t};
+function canvasOf(str,size){return new Promise((ok,no)=>{const im=new Image();im.onload=()=>{const c=document.createElement('canvas');c.width=c.height=size;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,size,size);x.drawImage(im,0,0,size,size);ok(c)};im.onerror=no;im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(str.replace('<svg ',`<svg width="${size}" height="${size}" `))})}
+let jsp;const loadPdf=()=>jsp||(jsp=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';s.onload=()=>ok(window.jspdf.jsPDF);s.onerror=()=>{jsp=null;no()};document.head.append(s)}));
+async function give(name,data){
+  if(!dl){const u=URL.createObjectURL(data),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);msg('Saved: '+name);return}
+  try{await dl.save({filename:name,data});msg('Saved: '+name)}catch(e){msg(e&&e.code==='declined'?'Download cancelled.':'Could not save the file here. Try again in a moment.')}
+}
+async function pdf(list){
+  msg('Making your PDF…');
+  try{
+    const J=await loadPdf(),doc=new J({unit:'mm',format:'a4'}),th=TH[M];
+    for(const [n,i] of list.entries()){
+      if(n)doc.addPage();
+      const c=await canvasOf(svg(gen(seed(i),i,th,WT),{},1.1),1800);
+      doc.setFont('helvetica','bold');doc.setFontSize(18);doc.text(`${th[0]} ${Y}: ${th[1]}`,105,20,{align:'center'});
+      doc.setFont('helvetica','normal');doc.setFontSize(11);doc.text(`Mandala No. ${i+1} (${LV[i]})`,105,27,{align:'center'});
+      doc.addImage(c.toDataURL('image/png'),'PNG',15,40,180,180);
+      doc.setFontSize(10);doc.text('Free printable from Mandala of the Month by PaperPetalStudio. A new set every month.',105,282,{align:'center'});
+    }
+    await give(list.length>1?`mandalas-${th[0].toLowerCase()}-${Y}.pdf`:`mandala-${th[0].toLowerCase()}-${Y}-${list[0]+1}.pdf`,doc.output('blob'));
+  }catch(e){msg('The PDF could not be made. Check your connection and try again.')}
+}
+$('#pdf').onclick=()=>pdf([IDX]);
+$('#pdfall').onclick=()=>pdf([0,1,2,3,4,5,6]);
+$('#png').onclick=async()=>{try{const c=await canvasOf(svg(items,cols,1.3),1600);c.toBlob(b=>give(`my-mandala-${TH[M][0].toLowerCase()}-${IDX+1}.png`,b),'image/png')}catch(e){msg('Could not make the picture.')}};
+function showVote(){
+  const e=fbGet()[fkey(IDX)]||{};
+  $('#up').setAttribute('aria-pressed',e.v===1);$('#down').setAttribute('aria-pressed',e.v===-1);
+  $('#note').value='';
+}
+function vote(v){
+  const fb=fbGet(),k=fkey(IDX),e=fb[k]||{};
+  e.v=e.v===v?0:v;e.f=items.feat;fb[k]=e;fbSet(fb);showVote();
+  post('/vote',{v:e.v,f:{T:items.feat.T,F:items.feat.F}}).then(ok=>msg(ok?(e.v?'Thanks! Your vote counts in this month\'s review.':'Vote removed.'):'Could not send your vote. Try again in a moment.')).catch(()=>msg('Could not send your vote. Check your connection.'));
+}
+$('#up').onclick=()=>vote(1);$('#down').onclick=()=>vote(-1);
+$('#send').onclick=()=>{
+  const t=$('#note').value.trim();if(!t){msg('Type an idea first.');return}
+  $('#send').disabled=true;
+  post('/idea',{text:t.slice(0,200)}).then(ok=>{if(ok){$('#note').value='';msg('Thanks! We read every idea at the end of the month.')}else msg('Could not send your idea. You can send up to 5 ideas a month.')}).catch(()=>msg('Could not send your idea. Check your connection.')).finally(()=>{$('#send').disabled=false});
+};
+
+const nx=new Date(now.getFullYear(),now.getMonth()+1,1),days=Math.ceil((nx-new Date(now.getFullYear(),now.getMonth(),now.getDate()))/864e5);
+$('#next').textContent=`${TH[nx.getMonth()][0]}'s set (${TH[nx.getMonth()][1].toLowerCase()}) appears in ${days} day${days===1?'':'s'}, on its own.`;
+
+head();palette();
+weights().then(w=>{WT=w;all()});
+}
+</script>
+</body>
+</html>
